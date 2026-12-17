@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autotelly",
+  "version": "${version}",
+  "name": "AutoTelly",
+  "description": "Automatic telly bridging with a configurable keybind and a small status HUD.",
+  "authors": ["AutoTelly"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autotelly.AutoTellyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
